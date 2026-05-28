@@ -4,7 +4,7 @@
 #profile-web-page-url: https://t.me/vantaVPNnews
 #announce: 🚀 30 стран | Обход глушилок, игровой, обычный | Рабочие ключи
 
-#subscription-userinfo: upload=0; download=0; total=0; expire=1761446400
+#subscription-userinfo: upload=0; download=0; total=0; expire=1752688800
 
 ================================================================
 ## 🚀 ОБХОД ГЛУШИЛОК (10 стран)
